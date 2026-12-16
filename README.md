@@ -38,7 +38,7 @@ All examples are built around the same **streaming-platform project** as the res
 | # | Folder | Video topic | What you'll learn | Status |
 |:-:|---|---|---|:-:|
 | 1 | `Part_4_1_Essential_Java_Libraries` | **Shaping text with Java Strings** | Concatenation with `+` (left to right), immutability, `length()`, `charAt()`, `indexOf()`, `substring()`, case and `equals()` / `equalsIgnoreCase()`, `startsWith()` / `contains()` / `replace()`, `strip()` / `trim()`, `indent()` / `stripIndent()`, `isEmpty()` / `isBlank()`, `format()` / `formatted()`, method chaining | ✅ |
-| 2 | `Part_4_2_Essential_Java_Libraries` | *Coming soon* | — | 🔜 |
+| 2 | `Part_4_2_Essential_Java_Libraries` | **Editing text in place with StringBuilder** | Why `String +=` in a loop wastes objects, mutability and chaining (methods return the same builder), the three constructors and capacity, `length()` / `charAt()` / `indexOf()` / `substring()`, `append()`, `insert()`, `delete()` / `deleteCharAt()`, `replace()`, `reverse()`, `toString()` | ✅ |
 | 3 | `Part_4_3_Essential_Java_Libraries` | *Coming soon* | — | 🔜 |
 | 4 | `Part_4_4_Essential_Java_Libraries` | *Coming soon* | — | 🔜 |
 | 5 | `Part_4_5_Essential_Java_Libraries` | *Coming soon* | — | 🔜 |
