@@ -39,7 +39,7 @@ All examples are built around the same **streaming-platform project** as the res
 |:-:|---|---|---|:-:|
 | 1 | `Part_4_1_Essential_Java_Libraries` | **Shaping text with Java Strings** | Concatenation with `+` (left to right), immutability, `length()`, `charAt()`, `indexOf()`, `substring()`, case and `equals()` / `equalsIgnoreCase()`, `startsWith()` / `contains()` / `replace()`, `strip()` / `trim()`, `indent()` / `stripIndent()`, `isEmpty()` / `isBlank()`, `format()` / `formatted()`, method chaining | ✅ |
 | 2 | `Part_4_2_Essential_Java_Libraries` | **Editing text in place with StringBuilder** | Why `String +=` in a loop wastes objects, mutability and chaining (methods return the same builder), the three constructors and capacity, `length()` / `charAt()` / `indexOf()` / `substring()`, `append()`, `insert()`, `delete()` / `deleteCharAt()`, `replace()`, `reverse()`, `toString()` | ✅ |
-| 3 | `Part_4_3_Essential_Java_Libraries` | *Coming soon* | — | 🔜 |
+| 3 | `Part_4_3_Essential_Java_Libraries` | **Telling same objects from equal values** | `==` on references vs `equals()`, why `StringBuilder` doesn't override `equals()`, why `String == StringBuilder` does not compile, the string pool, compile-time constants vs runtime Strings (`trim()`, `+=`), `new String()`, `intern()` | ✅ |
 | 4 | `Part_4_4_Essential_Java_Libraries` | *Coming soon* | — | 🔜 |
 | 5 | `Part_4_5_Essential_Java_Libraries` | *Coming soon* | — | 🔜 |
 | 6 | `Part_4_6_Essential_Java_Libraries` | *Coming soon* | — | 🔜 |
